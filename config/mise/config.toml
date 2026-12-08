@@ -1,11 +1,11 @@
 [bootstrap.packages]
-"brew:starship" = "latest"
-"brew:neovim" = "latest"
-"brew:lazygit" = "latest"
-"brew:jq" = "latest"
-"brew:ripgrep" = "latest"
-"brew:awscli" = "latest"
-"brew-cask:wezterm" = "latest"
+"brew:starship" = "1.28.0"
+"brew:neovim" = "0.12.7"
+"brew:lazygit" = "0.67.0"
+"brew:jq" = "1.8.2"
+"brew:ripgrep" = "16.0.0"
+"brew:awscli" = "2.43.3"
+"brew-cask:wezterm" = "20240203-110809-5046fc22"
 
 [dotfiles]
 "~/.config/init.sh" = "~/src/github.com/yu-hasebe/dotfiles/config/init.sh"
@@ -20,26 +20,28 @@
 "~/.zshrc/init" = { block = "source ~/.config/init.sh" }
 
 [tools]
-lua-language-server = "latest"
-stylua = "latest"
+lua-language-server = "3.19.2"
+stylua = "2.6.0"
 
-go = "latest"
-"go:golang.org/x/tools/gopls" = "latest"
-gofumpt = "latest"
+go = "1.27.4"
+"go:golang.org/x/tools/gopls" = "0.24.0"
+gofumpt = "0.12.0"
 
-rust = "latest"
+rust = "1.100.1"
 
-node = "latest"
-"npm:bash-language-server" = "latest"
-shfmt = "latest"
+node = "26.14.0"
+"npm:bash-language-server" = "5.8.1"
+shfmt = "3.15.0"
 
-"npm:typescript-language-server" = "latest"
-"npm:prettier" = "latest"
+"npm:typescript-language-server" = "6.1.0"
+"npm:prettier" = "3.10.2"
 
-taplo = "latest"
+taplo = "0.10.0"
 
-terraform = "latest"
-uv = "latest"
-"pipx:tftui" = "latest"
+terraform = "1.17.3"
+uv = "0.13.13"
+"pipx:tftui" = "0.14.1"
 
-herdr = "latest"
+ghq = "1.12.0"
+
+herdr = "0.9.5"
