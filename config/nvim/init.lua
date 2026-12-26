@@ -13,3 +13,8 @@ require("nvchad.autocmds")
 vim.schedule(function()
 	require("nvchad.mappings")
 end)
+
+-- Custom modules (agent change tracking, AI ask panel, memos)
+require("custom.agent")
+require("custom.ask")
+require("custom.memo")
