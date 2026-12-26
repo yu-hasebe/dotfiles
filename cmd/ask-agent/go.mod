@@ -1,4 +1,4 @@
-module github.com/yu-hasebe/dotfiles/cmd/ask-store
+module github.com/yu-hasebe/dotfiles/cmd/ask-agent
 
 go 1.23
 

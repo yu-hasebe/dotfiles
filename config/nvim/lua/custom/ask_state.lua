@@ -5,7 +5,7 @@ local fields = {
   "context", "label", "review", "mode", "source", "failed",
 }
 
-local function command() return { vim.g.ask_store or "ask-store", "--root", root } end
+local function command() return { vim.g.ask_agent or "ask-agent", "--root", root } end
 local function decode(text) return vim.json.decode(text, { luanil = { object = true, array = true } }) end
 local function warn(message)
   if message then vim.notify(message, vim.log.levels.WARN) end
